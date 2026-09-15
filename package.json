@@ -1,5 +1,5 @@
 {
-  "name": "@obinexusltd/obix-sdk-state",
+  "name": "@obinexusltd/obix-core-state",
   "version": "0.1.0",
   "description": "OBIX State - State machine minimization (automata-based state management)",
   "main": "dist/index.js",
@@ -10,8 +10,15 @@
     "test": "echo 'no tests yet'"
   },
   "files": [
-    "dist"
+    "dist",
+    "src",
+    "docs",
+    "README.md",
+    "tsconfig.json"
   ],
+  "directories": {
+    "doc": "docs"
+  },
   "exports": {
     ".": {
       "import": "./dist/index.js",
@@ -20,9 +27,6 @@
   },
   "license": "MIT",
   "author": "OBINexus <okpalan@protonmail.com>",
-  "peerDependencies": {
-    "@obinexusltd/obix-sdk-core": "^0.1.0"
-  },
   "publishConfig": {
     "access": "public"
   }
